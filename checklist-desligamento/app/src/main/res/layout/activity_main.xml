@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1976D2"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Checklist de Desligamento"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guia passo a passo: eSocial → FGTS Digital → Empregador Web"
+            android:textSize="14sp"
+            android:textColor="#E3F2FD"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <!-- Progresso -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFF3E0"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/progressText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Progresso: 0/12 (0%)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#E65100" />
+
+        <Button
+            android:id="@+id/newProcessButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Novo Processo"
+            android:textSize="12sp"
+            android:backgroundTint="#FF9800" />
+    </LinearLayout>
+
+    <!-- Lista de Checklist -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+    <!-- Botão de Reset -->
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reiniciar Checklist"
+        android:backgroundTint="#757575"
+        android:layout_margin="16dp" />
+
+</LinearLayout>
