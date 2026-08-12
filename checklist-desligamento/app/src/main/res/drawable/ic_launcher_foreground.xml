@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Clipboard/Checklist icon -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M54,36c-2.2,0 -4,-1.8 -4,-4s1.8,-4 4,-4s4,1.8 4,4S56.2,36 54,36zM54,40c3.3,0 6,2.7 6,6v48H48V46C48,42.7 50.7,40 54,40z"/>
+    
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M42,52h24v4H42V52zM42,64h24v4H42V64zM42,76h16v4H42V76z"/>
+    
+    <!-- Checkmark -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M50,88l-6,-6l2.8,-2.8L50,82.4l13.2,-13.2l2.8,2.8L50,88z"/>
+</vector>
